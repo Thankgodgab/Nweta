@@ -1,0 +1,30 @@
+<svg width="165" height="130" viewBox="0 0 165 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_29_50)">
+<path d="M139 67L124 79L96 96L105 105L113 109H126L133 105L136 101L139 93V67Z" fill="url(#paint0_linear_29_50)"/>
+<path d="M39 44L29 45L26 48L24 54V65L25 66V82L24 83L25 96L24 99L26 104H29L34 101L45 102L49 98L52 91V54L45 47L39 44Z" fill="url(#paint1_linear_29_50)"/>
+<path d="M26 31L27 36L40 38L41 41H44L45 43L51 47L68 65L70 71L90 90L117 74L129 65L139 55V23L135 19H128L120 22L113 31L112 35V67L111 68L101 60L64 24L57 20L49 18L37 20L32 23L26 31Z" fill="url(#paint2_linear_29_50)"/>
+<path d="M25 34V49V48L31 43H39L42 44L72 72L67 67V65L59 56L57 55L45 42L40 39L27 37L26 34H25Z" fill="#9CF408"/>
+<path d="M159 24L155 26V29L156 30L155 36L150 47L145 54L131 68L115 80L107 84L102 88L95 91L93 93L87 96H85L74 102H72L59 108L51 110L52 114L57 113L72 106H74L98 94L121 79L124 78L137 68L149 56L156 46L160 35L159 24Z" fill="#9CF408"/>
+<path d="M161 8L156 2H154L153 0H149V1L146 2L140 9H130L129 10L121 11L109 15L90 25L98 21L115 15H118L123 13H130L131 12L140 13L145 20L152 22L157 20L159 18L161 14V8Z" fill="#9CF408"/>
+<path d="M20 73L13 80L7 88L3 96L2 102L0 103V109L2 110L3 114L7 118L16 121H24L23 119V114L17 112L11 106L10 104V94L15 83L20 77V73Z" fill="#9CF408"/>
+<circle cx="38" cy="116" r="10.5" fill="#9CF408"/>
+<circle cx="150" cy="10" r="11" fill="#9CF408"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_29_50" x1="96" y1="67" x2="137.988" y2="109.988" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3DBB45"/>
+<stop offset="1" stop-color="#0A5A2B"/>
+</linearGradient>
+<linearGradient id="paint1_linear_29_50" x1="24" y1="44" x2="69.9854" y2="65.4599" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3DBB45"/>
+<stop offset="1" stop-color="#0A5A2B"/>
+</linearGradient>
+<linearGradient id="paint2_linear_29_50" x1="26" y1="18" x2="91.2584" y2="120.419" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3DBB45"/>
+<stop offset="1" stop-color="#0A5A2B"/>
+</linearGradient>
+<clipPath id="clip0_29_50">
+<rect width="165" height="130" fill="white"/>
+</clipPath>
+</defs>
+</svg>

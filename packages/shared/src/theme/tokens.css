@@ -1,0 +1,54 @@
+:root {
+  --color-forest-green: #123b32;
+  --color-electric-lime: #d9f36a;
+  --color-soft-ivory: #f7f8f3;
+  --color-charcoal: #202522;
+  --color-forest-tint: #e4ece8;
+  --color-lime-tint: #f0f9c9;
+  --color-body-muted: #4a524d;
+  --color-subtle-text: #8a918c;
+  --color-line: #e2e6dc;
+  --color-success: #1e9e5a;
+  --color-danger: #d64545;
+  --color-info: #2f6fed;
+
+  --font-family-sans: "Manrope", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  --font-size-display: 32px;
+  --line-height-display: 40px;
+  --font-size-h1: 24px;
+  --line-height-h1: 32px;
+  --font-size-h2: 20px;
+  --line-height-h2: 28px;
+  --font-size-h3: 17px;
+  --line-height-h3: 24px;
+  --font-size-body: 15px;
+  --line-height-body: 22px;
+  --font-size-small: 13px;
+  --line-height-small: 18px;
+  --font-size-caption: 11.5px;
+  --line-height-caption: 16px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  --radius-small: 8px;
+  --radius-medium: 12px;
+  --radius-button: 14px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+  --button-height: 52px;
+  --control-border-width: 1px;
+}
